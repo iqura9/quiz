@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { StepType } from './stepTypes';
+import { StepType } from './stepType';
 
 const StepTypeEnum = z.nativeEnum(StepType);
 
